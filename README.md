@@ -1,7 +1,7 @@
 # ICT-Lab-Portfolio-2026-CYS-21
 
-**Course:**AICT
-**Purpose:**Organized Portfolio of lab assignments completed during this semester.
+**Course:** AICT
+**Purpose:** Organized Portfolio of lab assignments completed during this semester.
 
 ## Repository Structure
 - **MS Word:** 'Lab # 1'
